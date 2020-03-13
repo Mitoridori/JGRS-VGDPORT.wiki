@@ -1,5 +1,5 @@
 
-Lost in Wonderlan
+Lost in Wonderland
 ________________________________________
 
 Game Design Document
