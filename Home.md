@@ -32,13 +32,13 @@ ________________________________________
 
 3.0 Core Game play
 
-	A third person view, where the character is moving about in the forest.  They will be able to pick up items and put them into their inventory.  This and other interactive game play will help complete their tasks
+A third person view, where the character is moving about in the forest.  They will be able to pick up items and put them into their inventory.  This and other interactive game play will help complete their tasks
 
 
 4.0 Game Environment
 	
 A forest like area where the trees and such are larger then life.  They are creatures in the environment who need assistance in order to get tasks done.   There will be a few combats, escort quest, and gathering quests. 
- 
+
 5.0 Interface
 	This will be played by using arrows and WASD, along with mouse control to work menus and interactions.  
 	
