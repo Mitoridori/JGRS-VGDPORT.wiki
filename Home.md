@@ -14,17 +14,13 @@ ________________________________________
 
 1.0 [Overview](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Overview)
 
-2.0 Plot & Settings	
+2.0 [Plot & Setting](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Plot&Setting)	
 
 3.0 Core Game Play	
 
 4.0 Environment Elements	
 
 5.0 Interface Usage
-
-2.0 Plot & Setting Information
-	The setting is the forest of Wonderland, in which the player will need to complete different types of quests in order to move forward.  They will be able to explore the forest until they have found a way back home. 
-	 
 
 3.0 Core Game play
 
