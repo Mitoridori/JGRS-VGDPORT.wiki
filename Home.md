@@ -16,16 +16,11 @@ ________________________________________
 
 2.0 [Plot & Setting](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Plot&Setting)	
 
-3.0 Core Game Play	
+3.0 [Core Game Play](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/CoreGamePlay)
 
-4.0 Environment Elements	
+4.0 [Environment Elements](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/EnvironmentElements)	
 
-5.0 Interface Usage
-
-3.0 Core Game play
-
-A third person view, where the character is moving about in the forest.  They will be able to pick up items and put them into their inventory.  This and other interactive game play will help complete their tasks
-
+5.0 [Interface Usage](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/InterfaceUsage)
 
 4.0 Game Environment
 	
