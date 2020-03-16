@@ -12,7 +12,7 @@ Version 1.1.0
 Table of Contents
 ________________________________________
 
-1.0 Overview	
+1.0 [Overview] ()
 
 2.0 Plot & Settings	
 
@@ -20,11 +20,7 @@ ________________________________________
 
 4.0 Environment Elements	
 
-5.0 Interface Usage	
-
-1.0 Overview
-
-   The character in this game, travels through a Wonderland like forest, as they are going to find and complete different quests to move forward on their adventure. 
+5.0 Interface Usage
 
 2.0 Plot & Setting Information
 	The setting is the forest of Wonderland, in which the player will need to complete different types of quests in order to move forward.  They will be able to explore the forest until they have found a way back home. 
