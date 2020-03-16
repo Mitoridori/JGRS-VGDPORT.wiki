@@ -20,12 +20,4 @@ ________________________________________
 
 4.0 [Environment Elements](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Environment-Elements)	
 
-5.0 [Interface Usage](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Interface-Usage)
-
-5.0 Interface
-This will be played by using arrows and WASD, along with mouse control to work menus and interactions.  
-	
-
-
-
-
+5.0 [Interface Usage](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Interface-Usage) 
