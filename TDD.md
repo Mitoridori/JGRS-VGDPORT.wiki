@@ -1,1 +1,1 @@
-1.0 (Quest System)[]
+1.0 [Quest System](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Quest-System)
