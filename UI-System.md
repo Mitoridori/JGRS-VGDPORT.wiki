@@ -10,4 +10,4 @@ This system will accomplish this by accessing the list of quests from an NPC and
 
 **3.0 UMLs**
 
-![PlayerHUD UML](https://github.com/Mitoridori/JGRS-VGDPORT/tree/master/VGDPORT%20-%20UMLs/APlayerHUDUML.mdj "PlayerHUD UML")
+![PlayerHUD UML](https://github.com/Mitoridori/JGRS-VGDPORT/blob/master/Images/PlayerHUDUML.PNG "PlayerHUD UML")
