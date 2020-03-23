@@ -10,4 +10,4 @@ each element will need these elements
 
 3.0 UML of Questing System 
 
-![](https://raw.githubusercontent.com/Mitoridori/JGRS-VGDPORT/master/VGDPORT%20-%20UMLs/QuestingSystemUML.png)
+![](https://github.com/Mitoridori/JGRS-VGDPORT/blob/master/Images/QuestingSystemUML.png)
