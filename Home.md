@@ -13,11 +13,11 @@ Version 1.1.0
 Table of Contents
 ________________________________________
 
-1.0 [Overview](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Overview)
+1.0 [**Overview**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Overview)
 
-2.0 [Plot & Setting](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Plot-&-Setting)	
+2.0 [**Plot & Setting**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Plot-&-Setting)	
 
-3.0 [Core Game Play](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Core-Game-Play)
+3.0 [**Core Game Play**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Core-Game-Play)
 
 4.0 [**Environment Elements**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Environment-Elements)	
 
