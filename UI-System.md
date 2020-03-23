@@ -8,6 +8,6 @@ This system will accomplish this by accessing the list of quests from an NPC and
 
 **3.0 UMLs**
 
-![PlayerHUD UML](https://github.com/Mitoridori/JGRS-VGDPORT/blob/master/Images/PlayerHUDUML.PNG "PlayerHUD UML")
-![QuestUI UML](https://github.com/Mitoridori/JGRS-VGDPORT/blob/master/Images/QuestUIUML.PNG "QuestUI UML")
-![UPlayerOverview UML](https://github.com/Mitoridori/JGRS-VGDPORT/blob/master/Images/UPlayerWidgetOverview.PNG "UPlayerOverview UML")
+![PlayerHUD UML](images/PlayerHUDUML.png)
+![QuestUI UML](images/QuestUIUML.PNG)
+![UPlayerOverview UML](images/UPlayerWidgetOverview.png)
