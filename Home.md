@@ -19,6 +19,8 @@ ________________________________________
 
 3.0 [Core Game Play](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Core-Game-Play)
 
-4.0 [Environment Elements](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Environment-Elements)	
+4.0 [**Environment Elements**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Environment-Elements)	
 
-5.0 [Interface Usage](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Interface-Usage) 
+5.0 [**Interface Usage**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Interface-Usage) 
+
+6.0 [**Menu Flow**](https://github.com/Mitoridori/JGRS-VGDPORT/wiki/Menu-Flow)
