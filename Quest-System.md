@@ -1,5 +1,3 @@
-each element will need these elements
-
 1.0 TRD
 
    This questing system is set up to store all the quest, and hand them out to the player as required.  It will track completed and uncompleted along with if a prerequisite has been done or not.  It will also need to track if things for the quest have been gathered up or not.  The last thing is hand out the right reward, be it coins, or experience or both. 
