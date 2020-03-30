@@ -1,3 +1,3 @@
 3.0 Core Game play
 
-A third person view, where the character is moving about in the forest.  They will be able to pick up items and put them into their inventory.  This and other interactive game play will help complete their tasks
+A third person view, where the character is moving about in the forest.  They will be able to pick up items and put them into their inventory.  This and other interactive game play will help complete their tasks. While playing the player will be able to upgrade their shops / buildings and complete quests located around the map to unlock new areas or buildings within the town. The player will also be able to gather objects such as minerals or wood to assist NPCs located within the town, this will reward the player with coin, which will in turn let them shop from a more diverse selection of NPCs.
